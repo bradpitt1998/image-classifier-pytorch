@@ -1,11 +1,15 @@
 # Image Classifier – PyTorch CIFAR-10
 
-Full PyTorch project scaffold as requested: train + eval + infer.
+Full PyTorch project scaffold: train + eval + infer + Gradio + Colab.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/gist/bradpitt1998/72e5c1670d6ed969c990a827ec216a29)
+**GitHub:** https://github.com/bradpitt1998/image-classifier-pytorch
 
-**Colab one-click:** https://colab.research.google.com/gist/bradpitt1998/72e5c1670d6ed969c990a827ec216a29
-Gist: https://gist.github.com/bradpitt1998/72e5c1670d6ed969c990a827ec216a29 — contains `colab_demo.ipynb`, `colab_train.py`, `README.md`, `demo.ipynb`
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bradpitt1998/image-classifier-pytorch/blob/main/colab_demo.ipynb)
+
+**Colab one-click GitHub:** https://colab.research.google.com/github/bradpitt1998/image-classifier-pytorch/blob/main/colab_demo.ipynb
+
+**Colab gist mirror:** https://colab.research.google.com/gist/bradpitt1998/72e5c1670d6ed969c990a827ec216a29
+Gist: https://gist.github.com/bradpitt1998/72e5c1670d6ed969c990a827ec216a29
 
 ## Structure
 ```
