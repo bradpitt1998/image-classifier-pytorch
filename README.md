@@ -8,8 +8,8 @@ Full PyTorch project scaffold: train + eval + infer + Gradio + Colab.
 
 **Colab one-click GitHub:** https://colab.research.google.com/github/bradpitt1998/image-classifier-pytorch/blob/main/colab_demo.ipynb
 
-**Colab gist mirror:** https://colab.research.google.com/gist/bradpitt1998/72e5c1670d6ed969c990a827ec216a29
-Gist: https://gist.github.com/bradpitt1998/72e5c1670d6ed969c990a827ec216a29
+**Colab gist mirror:** https://colab.research.google.com/gist/bradpitt1998/2816705fa8c7b00c29a5daaff3b14f1d
+Gist: https://gist.github.com/bradpitt1998/2816705fa8c7b00c29a5daaff3b14f1d
 
 ## Structure
 ```
